@@ -1,0 +1,9 @@
+graph TD
+    A[main] --> B{release/1.1}
+    B --> C[feature/pagos]
+    B --> D[hotfix/bug-154]
+    C --> B
+    D --> B
+    B --> A
+
+
